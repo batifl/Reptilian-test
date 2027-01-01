@@ -8,7 +8,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="[문진표] 비교계통 혈통 상관도 판독기" />
   <meta property="og:description" content="문서번호 REPT-2027-0101 · 거울 응시·섭식·감각 10항목 판독. 일상 반응 10항목 자가문진으로 산출하는 파충류·양서류 계통 잔존율" />
-  <meta property="og:image" content="https://batifl.github.io/저장소이름/og-image.png" />
+  <meta property="og:image" content="https://batifl.github.io/저장소이름/og-image.PNG" />
 <meta property="og:url" content="https://batifl.github.io/저장소이름/" />
   <style>
     :root {
