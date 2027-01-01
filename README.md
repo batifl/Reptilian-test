@@ -1,5 +1,5 @@
-# Reptilian-test
-<!DOCTYPE html>
+# 나도 혹시...? (Reptilian-test)
+<html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
