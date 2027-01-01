@@ -1,4 +1,4 @@
-# 나도 혹시...? (Reptilian-test)
+# 나도 혹시...? 렙틸리언 ?
 <html>
 <html lang="ko">
 <head>
